@@ -9,7 +9,7 @@ import { ingestCycle } from './ingest.js';
 import { countIssuesByContributor } from './counts.js';
 import { buildManifest, computePayouts, readLastManifestWindow } from './manifest.js';
 import { buildMerkleRoot } from './merkle.js';
-import { queryCycleInfo, relayCycleRoot } from './relay.js';
+import { createRelayContextForRun, queryCycleInfo, relayCycleRoot } from './relay.js';
 import { formatFinding, isBlocking, renderFindingsSummaryMarkdown, scanDirectory } from './scanner.js';
 
 /**
